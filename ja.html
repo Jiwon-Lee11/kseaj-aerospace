@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>航空宇宙研究分科会 — 在日韓国科学技術者協会</title>
+<title>KSEAJ AEROSPACE — 航空宇宙研究分科会</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🚀%3C/text%3E%3C/svg%3E">
 <meta name="description" content="日本で航空宇宙を研究する韓国人留学生・研究者のネットワーク。在日韓国科学技術者協会(KSEAJ)航空宇宙研究分科会。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<meta name="color-scheme" content="dark light">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 <style>body{font-family:"Noto Sans JP","Noto Sans KR",sans-serif}</style>
 </head>
@@ -15,18 +18,18 @@
 <nav><div class="in">
   <a class="brand" href="#top"><span class="dot"></span><span class="en">KSEAJ <b style="color:var(--flame)">AEROSPACE</b></span><small>航空宇宙研究分科会</small></a>
   <div class="links">
-    <a href="#about">紹介</a><a href="#event">合同分科会</a><a href="#activity">活動</a><a href="#history">記録</a><a href="#people">運営</a><a href="#members">会員</a>
+    <a href="#about">紹介</a><a href="#event">合同分科会</a><a href="#activity">活動</a><a href="#history">記録</a><a href="#people">運営</a><a href="#members">会員</a><a href="#library" id="libNav" hidden>資料室</a>
     <span style="color:var(--dim)">|</span>
     <a class="en" href="index.html">KO</a><a class="en" href="ja.html" style="color:var(--flame2)">JA</a><a class="en" href="en.html">EN</a>
   </div>
-  <a class="join" href="#join">加入のご相談</a>
+  <div class="nav-r"><button class="tgl" id="themeBtn" type="button" aria-label="ライト / ダーク 切り替え" title="ライト / ダーク 切り替え"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><a class="join" href="#join">加入のご相談</a></div>
 </div></nav>
 
 <header class="hero" id="top">
   <canvas id="stars"></canvas>
   <img class="glow" src="img/hero.jpg" alt="">
   <div class="wrap in">
-    <span class="kick en"><b>KSEAJ</b> 在日韓国科学技術者協会 研究分科会</span>
+    <a class="kick en" href="https://www.kseaj.com" target="_blank" rel="noopener"><b>KSEAJ</b> 在日韓国科学技術者協会 研究分科会 <i>↗</i></a>
     <h1>同じ空を研究する、<br><span class="grad">韓国人たちの軌道</span></h1>
     <p class="lead">日本各地の大学・研究機関に散らばる<b>航空宇宙分野の韓国人留学生・研究者</b>を、一つのネットワークに繋ぎます。研究を分かち合い、情報を集め、共に成長します。</p>
     <div class="cta">
@@ -155,7 +158,7 @@
   <div class="mgroup reveal"><div class="mlabel">学生会員 · 博士課程 <span class="en">4</span></div>
   <div class="mgrid">
     <div class="mem"><div class="av"><img src="img/members/minwoo.jpg" alt="한민우" loading="lazy"></div><dl class="mt"><dt>氏名</dt><dd class="mn"><span class="gr">D2</span> 한민우 <span class="role">創立分科会長</span></dd><dt>所属</dt><dd>東京大学, 航空宇宙工学</dd><dt>研究室</dt><dd>Komurasaki–Koizumi Lab</dd><dt>研究分野</dt><dd>水–マグネシウム マイクロハイブリッド推進</dd><dt>連絡先</dt><dd><span class="na">–</span></dd></dl></div>
-    <div class="mem"><div class="av"><img src="img/members/jiwon.jpg" alt="이지원" loading="lazy"></div><dl class="mt"><dt>氏名</dt><dd class="mn"><span class="gr">D2</span> 이지원 <span class="role">現分科会長</span></dd><dt>所属</dt><dd>東京大学, 航空宇宙工学</dd><dt>研究室</dt><dd>Komurasaki–Koizumi Lab</dd><dt>研究分野</dt><dd>電気推進 · 希薄流体力学</dd><dt>連絡先</dt><dd><a href="mailto:l.jiwon@al.t.u-tokyo.ac.jp">l.jiwon@al.t.u-tokyo.ac.jp</a></dd></dl></div>
+    <div class="mem"><div class="av"><img src="img/members/jiwon.jpg" alt="이지원" loading="lazy"></div><dl class="mt"><dt>氏名</dt><dd class="mn"><span class="gr">D2</span> 이지원 <span class="role">現分科会長</span></dd><dt>所属</dt><dd>東京大学, 航空宇宙工学</dd><dt>研究室</dt><dd>Komurasaki–Koizumi Lab</dd><dt>研究分野</dt><dd>電気推進 · 希薄流体力学</dd><dt>連絡先</dt><dd><a href="mailto:l.jiwon@al.t.u-tokyo.ac.jp">l.jiwon@al.t.u-tokyo.ac.jp</a></dd><dt>ホームページ</dt><dd><a class="home" href="https://jiwon-lee11.github.io/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h4.5v-5.5h4v5.5h4.5V10"/></svg>jiwon-lee11.github.io</a></dd></dl></div>
     <div class="mem"><div class="av"><span class="ph"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="24" r="12"/><path d="M10 58c2-13 11-19 22-19s20 6 22 19z"/></svg></span></div><dl class="mt"><dt>氏名</dt><dd class="mn"><span class="gr">D1</span> 정상욱</dd><dt>所属</dt><dd>東京大学, 航空宇宙工学</dd><dt>研究室</dt><dd>Komurasaki–Koizumi Lab</dd><dt>研究分野</dt><dd><span class="na">–</span></dd><dt>連絡先</dt><dd><span class="na">–</span></dd></dl></div>
     <div class="mem"><div class="av"><span class="ph"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="24" r="12"/><path d="M10 58c2-13 11-19 22-19s20 6 22 19z"/></svg></span></div><dl class="mt"><dt>氏名</dt><dd class="mn"><span class="gr">D1</span> 조은솔</dd><dt>所属</dt><dd>東京大学, 地球惑星物理学</dd><dt>研究室</dt><dd><span class="na">–</span></dd><dt>研究分野</dt><dd><span class="na">–</span></dd><dt>連絡先</dt><dd><span class="na">–</span></dd></dl></div>
   </div></div>
@@ -175,6 +178,20 @@
   <div class="mgrid">
     <div class="mem"><div class="av"><span class="ph"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="24" r="12"/><path d="M10 58c2-13 11-19 22-19s20 6 22 19z"/></svg></span></div><dl class="mt"><dt>氏名</dt><dd class="mn"><span class="gr">修了</span> 노승현 <span class="role">創立メンバー</span></dd><dt>所属</dt><dd>東京大学, 先端エネルギー工学</dd><dt>研究室</dt><dd><span class="na">–</span></dd><dt>研究分野</dt><dd><span class="na">–</span></dd><dt>連絡先</dt><dd><span class="na">–</span></dd></dl></div>
   </div></div>
+</div></section>
+
+<section id="library" style="padding-top:0" hidden><div class="wrap">
+  <div class="reveal">
+    <div class="sec-kick en">LIBRARY</div>
+    <h2>会員資料室 <span class="lock">🔒</span></h2>
+    <p class="sec-sub">会員専用の資料です。閲覧権限のある Google アカウントでログインすると開けます。</p>
+  </div>
+  <div class="libgrid reveal"><div class="lib"><h4>奨学金 · 学振(JSPS)</h4><p>申請書・研究計画書の採択例</p></div><div class="lib"><h4>Travel grant · 公募</h4><p>締切と応募のコツ</p></div><div class="lib"><h4>イベント資料</h4><p>交流会・セミナーの発表スライドと記録</p></div><div class="lib"><h4>運営文書</h4><p>会則、加入様式、活動報告書</p></div></div>
+  <p class="reveal" style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn pri" id="libBtn" href="#" target="_blank" rel="noopener">資料室を開く (Google Drive) →</a>
+    <a class="btn sec" href="mailto:l.jiwon@al.t.u-tokyo.ac.jp?subject=[航空宇宙分科会] 資料室の閲覧権限申請">閲覧権限を申請</a>
+  </p>
+  <p class="lib-note reveal">権限がない場合は Google の「アクセス権が必要です」画面が表示されます。会員の方は使用する Google アカウントをメールでお知らせください。</p>
 </div></section>
 
 <section id="join" style="padding-top:0"><div class="wrap">

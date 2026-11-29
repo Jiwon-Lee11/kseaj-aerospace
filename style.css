@@ -129,7 +129,7 @@ footer a{color:var(--sub)}footer a:hover{color:var(--flame2)}
 @media(max-width:620px){.mgrid{grid-template-columns:1fr}}
 .mem{display:flex;gap:16px;align-items:center;padding:10px 12px;border-radius:14px;border:1px solid transparent;min-width:0;transition:.2s}
 .mem:hover{background:var(--panel);border-color:var(--line)}
-.av{flex:0 0 84px;width:84px;height:112px;border-radius:10px;overflow:hidden;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line2)}
+.av{flex:0 0 90px;width:90px;height:120px;border-radius:10px;overflow:hidden;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line2)}
 .av img{width:100%;height:100%;object-fit:cover;display:block}
 .av .ph{display:flex;width:100%;height:100%;align-items:center;justify-content:center}
 .av .ph svg{width:44px;height:44px;fill:var(--dim)}
@@ -141,3 +141,4 @@ footer a{color:var(--sub)}footer a:hover{color:var(--flame2)}
 .mt .role{display:inline-block;font-size:11px;font-weight:700;color:var(--flame2);border:1px solid rgba(255,138,61,.35);border-radius:999px;padding:0 8px;margin-left:6px;vertical-align:2px;line-height:1.6}
 .mt a{color:var(--cyan)}.mt a:hover{text-decoration:underline}
 .mt .na{color:var(--dim)}
+.mt .gr{color:var(--plume);font-size:13px;font-weight:700;margin-right:2px}

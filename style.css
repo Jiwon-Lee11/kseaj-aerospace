@@ -133,6 +133,7 @@ h2{font-size:clamp(26px,3.6vw,38px);font-weight:900;letter-spacing:-.02em;line-h
 footer{border-top:1px solid var(--line);padding:36px 0 44px;color:var(--dim);font-size:13px}
 footer .in{max-width:1080px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--sub)}footer a:hover{color:var(--flame2)}
+.btn.off{cursor:not-allowed;color:var(--sub)}.btn.off:hover{border-color:var(--line2);color:var(--sub);transform:none}
 /* library */
 .wip{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--flame2);border:1px dashed var(--flame);border-radius:6px;padding:1px 7px;margin-left:8px;vertical-align:middle;line-height:1.6}
 h2 .wip{font-size:12px;vertical-align:.5em}

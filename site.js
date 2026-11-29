@@ -2,7 +2,7 @@
 const FORM_URL = "";
 if(FORM_URL){const b=document.getElementById('formBtn');b.href=FORM_URL;b.target="_blank";b.rel="noopener";b.style.display="inline-flex";}
 // 회원 자료실 Google Drive 폴더 URL — 공유 설정은 '제한됨'으로 두고 회원 계정만 추가하세요. 비워 두면 자료실 탭이 숨겨집니다
-const DRIVE_URL = "";
+const DRIVE_URL = "https://drive.google.com/drive/folders/1u0NfknLWVX4aYyqiIh6AUSKdsMY3_5QZ";
 if(DRIVE_URL){const s=document.getElementById('library'),n=document.getElementById('libNav'),b=document.getElementById('libBtn');if(s)s.hidden=false;if(n)n.hidden=false;if(b)b.href=DRIVE_URL;}
 document.body.classList.add('js');
 // theme toggle: system setting by default, the visitor's pick is remembered
